@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **183 live, verified AI, Machine Learning, LLM, MLOps, and Data Engineering roles** across **123 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated board of **183 live, verified AI, Machine Learning, LLM, MLOps, and Data Engineering roles** across **124 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -42,8 +42,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Fri, 04 Dec 2026 06:45:11 UTC`
-- **Live verified roles in this board:** **183** across **123** employers
+- **Last synced:** `Fri, 04 Dec 2026 06:51:40 UTC`
+- **Live verified roles in this board:** **183** across **124** employers
 - **Machine-readable exports:** [`data/jobs.json`](data/jobs.json) · [`data/jobs.csv`](data/jobs.csv)
 - **More Tivrin Open-Source Boards:** [Global Remote & UAE/GCC Jobs](https://github.com/tivrin/global-remote-jobs-2026) · [Tech & Finance Internships 2026](https://github.com/tivrin/tech-internships-2026) · [Global Salary Benchmarks 2026](https://github.com/tivrin/global-salary-benchmarks-2026) · [Tivrin MCP Server](https://github.com/tivrin/tivrin-mcp-server)
 
@@ -74,14 +74,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Roblox** | Senior Data Scientist, Ads Systems | San Mateo, USA | Visa · $221.4k–$263.7k/yr | Nov 30 | [Apply →](https://tivrin.com/jobs/senior-data-scientist-ads-systems-roblox-san-mateo-735472) |
-| **Telnyx** | Founding Growth Engineer (AI Growth / Conversion / Distribution) | Remote, UAE | Remote · Visa · $2,500/mo · Tax-free | Nov 21 | [Apply →](https://tivrin.com/jobs/founding-growth-engineer-ai-growth-conversion-distribution-telnyx-san-francisco-722604) |
 | **Nagarro** | Senior Staff Engineer, Generative AI | Remote | Remote | Dec 3 | [Apply →](https://tivrin.com/jobs/senior-staff-engineer-generative-ai-nagarro-india-743933) |
-| **SiteMinder** | Principal Data Scientist | Remote | Remote | Dec 3 | [Apply →](https://tivrin.com/jobs/principal-data-scientist-siteminder-pune-748164) |
 | **OpenAI** | Applied AI Engineer | Remote | Remote | Dec 3 | [Apply →](https://tivrin.com/jobs/applied-ai-engineer-openai-delhi-748153) |
-| **Oscilar** | Engineering Manager - AI Agents (Agent Platform, LLMs, Evals) | Remote, worldwide | Worldwide · ₹4 L a year | Nov 18 | [Apply →](https://tivrin.com/jobs/engineering-manager-ai-agents-agent-platform-llms-evals-oscilar-remote-719354) |
-| **GitLab** | Data Scientist, Enterprise Analytics | Remote, worldwide | Remote | Nov 28 | [Apply →](https://tivrin.com/jobs/data-scientist-enterprise-analytics-gitlab-remote-715722) |
-| **Verve** | Senior Machine Learning Engineer – Verve for Advertisers (VFA) | Remote, worldwide | Worldwide | Nov 25 | [Apply →](https://tivrin.com/jobs/senior-machine-learning-engineer-verve-for-advertisers-vfa-verve-remote-722777) |
-| **Western Digital** | Manager, Data Science | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/manager-data-science-western-digital-bengaluru-750780) |
 | **UnitedHealth Group (Optum)** | Manager AI/ML Engineering | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/manager-ai-ml-engineering-unitedhealth-group-optum-bengaluru-750069) |
 | **UnitedHealth Group (Optum)** | Lead AI/ML Engineer - Databricks , Java | Bengaluru | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/lead-ai-ml-engineer-databricks-java-unitedhealth-group-optum-bengaluru-750068) |
 | **UnitedHealth Group (Optum)** | Software Engineering Lead- Salesforce Developer, AI Enabled | Hyderabad | Direct portal | Dec 4 | [Apply →](https://tivrin.com/jobs/software-engineering-lead-salesforce-developer-ai-enabled-unitedhealth-group-optum-hyderabad-750064) |
@@ -128,6 +122,12 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Qube Cinema** | AI Video Creator Intern (Generative Media & Brand Storytelling) | Chennai | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/ai-video-creator-intern-generative-media-and-brand-storytelling-qube-cinema-chennai-747863) |
 | **Birlasoft** | Generative AI Consultant | Hinjawadi | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/generative-ai-consultant-birlasoft-hinjawadi-696089) |
 | **Godrej Industries Group** | AI Engineer – Generative AI & Agentic AI | Mumbai | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/ai-engineer-generative-ai-and-agentic-ai-godrej-industries-group-mumbai-738289) |
+| **Siemens** | Senior AI/ML Engineer – NLP & Generative AI | Bengaluru | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/senior-ai-ml-engineer-nlp-and-generative-ai-siemens-bengaluru-743056) |
+| **Arting Digital** | AI/ML & Generative AI Engineer | Bengaluru | ₹16 L a year | Nov 18 | [Apply →](https://tivrin.com/jobs/ai-ml-and-generative-ai-engineer-arting-digital-bengaluru-650848) |
+| **ZF** | Senior Technical Program Lead- AI & LLM | Hyderabad | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/senior-technical-program-lead-ai-and-llm-zf-hyderabad-741655) |
+| **EY** | EY - GDS Consulting - AIA -Generative AI - Senior | Kolkata | Direct portal | Nov 26 | [Apply →](https://tivrin.com/jobs/ey-gds-consulting-aia-generative-ai-senior-ey-kolkata-742438) |
+| **Citi** | Generative AI Software Engineer | Pune | Direct portal | Nov 25 | [Apply →](https://tivrin.com/jobs/generative-ai-software-engineer-match-me-resume-match-citi-pune-688458) |
+| **Accenture** | LLM Model Developer | Hyderabad | Direct portal | Nov 24 | [Apply →](https://tivrin.com/jobs/llm-model-developer-accenture-hyderabad-680113) |
 
 <p align="right"><a href="#ai-ml-llm--data-engineering-jobs-2026">↑ Back to top</a></p>
 
