@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated board of **234 live, verified AI, Machine Learning, LLM, MLOps, and Data Engineering roles** across **177 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
+Daily auto-updated board of **249 live, verified AI, Machine Learning, LLM, MLOps, and Data Engineering roles** across **197 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Install Tivrin Chrome Extension" /></a>
@@ -23,7 +23,7 @@ Daily auto-updated board of **234 live, verified AI, Machine Learning, LLM, MLOp
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Verified_Openings-234-16a34a?style=flat-square" alt="Verified Openings" />
+  <img src="https://img.shields.io/badge/Verified_Openings-249-16a34a?style=flat-square" alt="Verified Openings" />
   <img src="https://img.shields.io/badge/Updates-Daily_at_05:00_UTC-2563eb?style=flat-square" alt="Daily Auto Update" />
   <img src="https://img.shields.io/badge/Formats-Markdown_%7C_JSON_%7C_CSV-111111?style=flat-square" alt="Open Data Formats" />
 </p>
@@ -42,18 +42,18 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Mon, 28 Dec 2026 13:45:59 UTC`
-- **Live verified roles in this board:** **234** across **177** employers
+- **Last synced:** `Tue, 29 Dec 2026 13:11:15 UTC`
+- **Live verified roles in this board:** **249** across **197** employers
 - **Machine-readable exports:** [`data/jobs.json`](data/jobs.json) · [`data/jobs.csv`](data/jobs.csv)
 - **More Tivrin Open-Source Boards:** [Global Remote & UAE/GCC Jobs](https://github.com/Tivrin/global-remote-jobs-2026) · [Tech & Finance Internships 2026](https://github.com/Tivrin/tech-internships-2026) · [Global Salary Benchmarks 2026](https://github.com/Tivrin/global-salary-benchmarks-2026) · [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server)
 
 | Track | Open Roles | Focus |
 | :--- | :---: | :--- |
 | [LLM, GenAI & AI Engineering (Global & Remote)](#llm-genai--ai-engineering-global--remote) | **55** | Applied AI, LLM systems, agentic workflows, multimodal AI, and AI platform engineering roles worldwide. |
-| [Machine Learning & Deep Learning](#machine-learning--deep-learning) | **51** | Production machine learning, research engineering, recommendation systems, and deep learning openings. |
+| [Machine Learning & Deep Learning](#machine-learning--deep-learning) | **46** | Production machine learning, research engineering, recommendation systems, and deep learning openings. |
 | [Data Engineering, MLOps & AI Infrastructure](#data-engineering-mlops--ai-infrastructure) | **55** | Data pipelines, Spark/Snowflake/Databricks architecture, MLOps platforms, and GPU/cloud inference engineering. |
 | [Data Science, NLP & Computer Vision](#data-science-nlp--computer-vision) | **50** | Applied data science, natural language processing, computer vision, experimentation, and decision science roles. |
-| [Analytics Engineering & Applied Data (Global & GCC)](#analytics-engineering--applied-data-global--gcc) | **23** | Product analytics, BI engineering, SQL/dbt modeling, and quantitative analytics openings across global hubs. |
+| [Analytics Engineering & Applied Data (Global & GCC)](#analytics-engineering--applied-data-global--gcc) | **43** | Product analytics, BI engineering, SQL/dbt modeling, and quantitative analytics openings across global hubs. |
 
 ---
 
@@ -80,61 +80,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Clera** | AI Forward Deployed Strategist | Remote, USA | Remote · Visa · $160k–$220k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-forward-deployed-strategist-clera-new-york-2808256) |
-| **Weekday AI** | Voice Actor, AI Expert | Remote, USA | Remote · $50–$100/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/voice-actor-ai-expert-weekday-ai-remote-2818937) |
-| **Weekday AI** | Survey Researcher, AI Expert | Remote, USA | Remote · $120/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/survey-researcher-ai-expert-weekday-ai-remote-2818921) |
-| **Weekday AI** | HR Generalist, AI Expert | Remote, USA | Remote · $100/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/hr-generalist-ai-expert-weekday-ai-remote-2818768) |
-| **True Talent Solutions Partners** | Machine Learning Engineer | Seattle, USA | Visa · $120k–$220k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-true-talent-solutions-partners-seattle-2808086) |
-| **True Talent Solutions Partners** | AI Field Engineer, AI Natives | Remote, USA | Remote · $176k–$228k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-field-engineer-ai-natives-true-talent-solutions-partners-san-mateo-2808050) |
-| **Standard Bots** | Staff AI Research Engineer | Remote, USA | Remote · $250k–$300k/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/staff-ai-research-engineer-standard-bots-remote-w11-2493293) |
+| **Weekday AI** | Voice Actor, AI Expert | Remote, UK | Remote · $50–$100/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/voice-actor-ai-expert-weekday-ai-remote-2818936) |
+| **Altren AI** | AI Data Science Intern (UK) | Remote, UK | Remote · £37/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-data-science-intern-uk-altren-ai-remote-w2-3460258) |
 | **Lyft** | Data Scientist, Causal Inference - Lyft Go | Remote, Worldwide | Worldwide · $128k–$160k/yr | Dec 24 | [Apply →](https://tivrin.com/jobs/data-scientist-causal-inference-lyft-go-lyft-san-francisco-2490192) |
-| **recruitbots ai** | Associate AI Engineer | Remote | Remote · ₹4 L–₹8 L a year | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-ai-engineer-recruitbots-ai-india-3398325) |
-| **mailermen** | AI / Machine Learning Engineer | Remote | Remote · ₹24k a month | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-machine-learning-engineer-mailermen-pune-3289844) |
-| **Uprep Technology** | Senior AI / Prompt Engineer | Remote | Remote · ₹12 L–₹18 L a year | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-ai-prompt-engineer-uprep-technology-india-2802931) |
-| **Uprep Technology** | Mid-Level AI / Prompt Engineer | Remote | Remote · ₹7.2 L–₹10.8 L a year | Dec 27 | [Apply →](https://tivrin.com/jobs/mid-level-ai-prompt-engineer-uprep-technology-india-2802930) |
-| **Uprep Technology** | Junior AI / Prompt Engineer | Remote | Remote · ₹3.6 L–₹6 L a year | Dec 27 | [Apply →](https://tivrin.com/jobs/junior-ai-prompt-engineer-uprep-technology-india-2802929) |
-| **Clera** | Mid-Level Machine Learning Engineer | San Francisco, USA | $140k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/mid-level-machine-learning-engineer-clera-san-francisco-2808255) |
-| **True Talent Solutions Partners** | Staff Machine Learning Engineer, VLA Training | New York, USA | $250k–$300k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/staff-machine-learning-engineer-vla-training-true-talent-solutions-partners-new-york-2808052) |
+| **Unlockhealth** | Director, Media AI Solutions | Chicago, USA | $140k–$160k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/director-media-ai-solutions-unlockhealth-chicago-2978591) |
+| **Tatari** | Senior Research Data Scientist | San Francisco, USA | $200k–$240k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-research-data-scientist-tatari-san-francisco-2978590) |
+| **Tatari** | Lead Data Scientist | New York, USA | $200k–$240k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/lead-data-scientist-tatari-new-york-2978587) |
+| **Paccar** | Data Scientist | Renton, USA | $104.1k–$146.6k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/data-scientist-paccar-renton-2977760) |
+| **Sofitechsolutions** | Staff Data Engineer | San Francisco, USA | $144k–$247.5k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/staff-data-engineer-sofitechsolutions-san-francisco-2974094) |
+| **Institute of Foundation Models** | AI Research Intern - Product | Sunnyvale, USA | $100k–$140k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-research-intern-product-institute-of-foundation-models-sunnyvale-2973982) |
+| **Idme** | Senior Data Scientist, Marketing Analytics | Mountain View, USA | $166k–$216k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-data-scientist-marketing-analytics-idme-mountain-view-2973111) |
+| **Knoetic** | Senior Applied AI Engineer, New AI Products (IC) | New York City, USA | $200k–$250k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-applied-ai-engineer-new-ai-products-ic-knoetic-new-york-city-2971888) |
+| **Knoetic** | Staff Applied AI Engineer, New AI Products (IC) | New York City, USA | $250k–$325k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/staff-applied-ai-engineer-new-ai-products-ic-knoetic-new-york-city-2971885) |
+| **MetroStar** | Sr. Data Engineer III (6945) | Washington, Reston, USA | $200k–$223k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-iii-6945-metrostar-washington-2971689) |
+| **MetroStar** | Sr. Data Engineer II (6944) | Reston, Washington, USA | $180k–$200k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-ii-6944-metrostar-reston-2971687) |
+| **Handshake** | Principal Founding Engineer, LLM Safety | San Francisco, USA | Hybrid · $350k–$430k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/principal-founding-engineer-llm-safety-handshake-san-francisco-2971105) |
+| **Avathon** | AI Engineer, Data/Pipeline | Henderson, USA | $110k–$160k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-engineer-data-pipeline-avathon-henderson-2846004) |
+| **Michael Page Technology** | Lead Data Engineer | Basingstoke, UK | £500–£650/day | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-data-engineer-michael-page-technology-basingstoke-w8-3941062) |
 | **Standard Life** | Junior HR AI Solutions Engineer | Edinburgh, UK | Hybrid · £36k–£48k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/junior-hr-ai-solutions-engineer-standard-life-london-2815727) |
-| **Michael Page Ireland, Netherlands & US** | Data Scientist | Southampton, UK | £45k–£50k/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/data-scientist-michael-page-uk-cardiff-w10-1204308) |
-| **Michael Page Ireland, Netherlands & US** | Lead Data Scientist | Leeds, UK | £80k–£95k/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/lead-data-scientist-michael-page-uk-leeds-w10-1204381) |
-| **Michael Page Ireland, Netherlands & US** | Lead AI Architect - Hybrid / Remote | London, UK | Hybrid · £80k–£95k/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/lead-ai-architect-hybrid-remote-michael-page-uk-london-w10-1204550) |
+| **iwoca** | Data Scientist - Credit Risk Modelling | London, UK | Hybrid · £60k–£90k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/data-scientist-credit-risk-modelling-iwoca-london-w8-3934698) |
+| **Infinitesima** | Data Science Lead | Abingdon, UK | £70k–£85k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/data-science-lead-infinitesima-abingdon-w3-4086845) |
+| **Standard Life (Phoenix Group)** | Junior HR AI Solutions Engineer | Birmingham, UK | Hybrid · £36k–£48k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/junior-hr-ai-solutions-engineer-standard-life-phoenix-group-birmingham-w7-3361011) |
+| **Michael Page Ireland, Netherlands & US** | Data Engineer | Manchester, UK | £55k–£60k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-michael-page-uk-manchester-w10-1205006) |
+| **Harnham - Data & Analytics Recruitment** | Data Science/Analyst | London, UK | Hybrid · £50k–£60k/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/data-science-analyst-harnham-data-and-analytics-recruitment-london-w8-3954960) |
+| **Harnham - Data & Analytics Recruitment** | Data and AI Lead | London, UK | Hybrid · £100k/yr | Dec 27 | [Apply →](https://tivrin.com/jobs/data-and-ai-lead-harnham-data-and-analytics-recruitment-london-w8-3958677) |
 | **Conga** | Staff Data Engineer | Remote, Worldwide | Remote · $159.1k–$229.9k/yr | Dec 23 | [Apply →](https://tivrin.com/jobs/staff-data-engineer-conga-remote-2384730) |
-| **Carrington Recruitment Solutions** | AI Solutions Engineer, AI Consultant, Microsoft Copilot Studio, London | London, UK | Hybrid · £90/hr | Dec 25 | [Apply →](https://tivrin.com/jobs/ai-solutions-engineer-ai-consultant-microsoft-copilot-studio-london-carrington-recruitment-solut-w4-2672689) |
 | **Resend** | Data Engineer | Remote, Worldwide | Remote · $160k–$200k/yr | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-resend-remote-2383559) |
-| **Carrington Recruitment Solutions** | AI Solutions Engineer, AI Consultant, Microsoft Copilot Studio, Power… | London, UK | Hybrid · £90k–£110k/yr | Dec 25 | [Apply →](https://tivrin.com/jobs/ai-solutions-engineer-ai-consultant-microsoft-copilot-studio-power-platform-low-code-engineer-ca-w10-4124791) |
-| **Sarvsuraksha IT** | AI / ML Engineer | Delhi | ₹2 L–₹6 L a year | Dec 26 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-sarvsuraksha-it-delhi-2802515) |
+| **Motive** | GTM AI Engineer | Remote, USA | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/gtm-ai-engineer-motive-remote-2977985) |
+| **Nebius** | Senior Customer AI Engineer - Token Factory | Remote, USA | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-customer-ai-engineer-token-factory-nebius-remote-2846036) |
+| **Guesty/10.000** | Data Scientist - Product Builder | Remote, UK | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/data-scientist-product-builder-guesty-10-000-london-2841093) |
+| **Oyster** | Senior AI Solutions Engineer | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-ai-solutions-engineer-oyster-remote-2980734) |
 | **Connect Life Solutions** | Generative AI Governance and Controls Lead | Remote | Remote · ₹12 L–₹50 L a year | Dec 22 | [Apply →](https://tivrin.com/jobs/generative-ai-governance-and-controls-lead-connect-life-solutions-india-2341129) |
+| **CodeRoad** | Senior Software Engineer (Java & Agentic AI) | Remote, Worldwide | Remote | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-java-and-agentic-ai-coderoad-remote-2974174) |
 | **Lyft** | Staff Data Scientist, Rider Experience | Remote, Worldwide | Worldwide · $176k–$220k/yr | Dec 18 | [Apply →](https://tivrin.com/jobs/staff-data-scientist-rider-experience-lyft-new-york-2297467) |
-| **I Fusion IT Solutions** | Python Developer / AI-ML Engineer / Data Scientist | Hyderabad | ₹5 L a year | Dec 26 | [Apply →](https://tivrin.com/jobs/python-developer-ai-ml-engineer-data-scientist-i-fusion-it-solutions-hyderabad-3148941) |
 | **RevenueCat** | Director of Data Science | Remote, Worldwide | Remote · $317k/yr | Dec 19 | [Apply →](https://tivrin.com/jobs/director-of-data-science-revenuecat-remote-2383414) |
 | **Lyft** | Data Scientist, Algorithms - Integrity & Identity | Remote, Worldwide | Worldwide · $128k–$160k/yr | Dec 17 | [Apply →](https://tivrin.com/jobs/data-scientist-algorithms-integrity-and-identity-lyft-san-francisco-2297445) |
-| **Novee Security** | AI Researcher | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-researcher-novee-security-remote-w6-378200) |
-| **Novee Security** | AI Engineer | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-engineer-novee-security-remote-w6-378196) |
-| **careers.hetz.vc** | AI-Native BDR, Enterprise | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/outbound-ai-engineer-careers-hetz-vc-new-york-w8-334044) |
-| **Kainos** | Senior AI Engineer (Defence) | Remote, UK | Remote | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-ai-engineer-defence-kainos-remote-w2-2549962) |
 | **Truveta** | Senior Applied Research Scientist – Maternal & Child Health | Remote, Worldwide | Remote · $158k–$175k/yr | Dec 17 | [Apply →](https://tivrin.com/jobs/senior-applied-research-scientist-maternal-and-child-health-truveta-seattle-2352973) |
-| **Kainos** | Lead AI Engineer - Workday Products | Remote, UK | Remote | Dec 25 | [Apply →](https://tivrin.com/jobs/lead-ai-engineer-workday-products-kainos-remote-w2-3068199) |
-| **Flosum** | Full-Time Cold Email Lead: AI-Personalized B2B Outbound (UK) | Remote, UK | Remote | Dec 25 | [Apply →](https://tivrin.com/jobs/full-time-cold-email-lead-ai-personalized-b2b-outbound-uk-flosum-remote-w2-3069127) |
-| **JPMorgan Chase** | Cybersecurity AI/ML Lead - Data Scientist | McLean, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/cybersecurity-ai-ml-lead-data-scientist-jpmorgan-chase-wilmington-2817871) |
-| **Clera** | Talent AI Operator | San Francisco, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/talent-ai-operator-clera-san-francisco-2808247) |
-| **Eifn** | Senior Data Engineer | USA | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-eifn-united-states-2800078) |
+| **Nutrabay** | AI Engineer | Delhi | ₹18 L–₹20 L a year | Dec 23 | [Apply →](https://tivrin.com/jobs/ai-engineer-nutrabay-delhi-2979504) |
+| **Precoat Metals** | MS Fabric Data Engineer | Fort Worth, USA | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/ms-fabric-data-engineer-precoat-metals-fort-worth-2977634) |
+| **Plexusworldwidellc** | Principal AI Engineer | Scottsdale, USA | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/principal-ai-engineer-plexusworldwidellc-scottsdale-2972286) |
+| **Axle** | Research Scientist – Membrane Biochemistry and Parasitology | Bethesda, USA | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/research-scientist-membrane-biochemistry-and-parasitology-axle-bethesda-2972005) |
+| **Employer not named (jackandjill.ai)** | Lead AI Engineer | London, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-ai-engineer-employer-not-named-jackandjill-ai-london-w1-3487104) |
+| **Antal International Networks** | AI Engineer | Noida | ₹3 L–₹7 L a year | Dec 23 | [Apply →](https://tivrin.com/jobs/ai-engineer-antal-international-networks-noida-2974695) |
+| **Capital One UK** | Lead Data Scientist /Deep Learning Practitioner | Nottingham, UK | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-data-scientist-deep-learning-practitioner-capital-one-uk-nottingham-w6-3142297) |
+| **NeuroDOCTRINE** | Machine Learning Engineer, Neural Decoding — Manchester/Los Angeles | Manchester, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-neural-decoding-manchester-los-angeles-neurodoctrine-manchester-w0-3339686) |
+| **NeuroDOCTRINE** | On-Device ML Engineer, Federated Learning — Manchester/Los Angeles | Manchester, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/on-device-ml-engineer-federated-learning-manchester-los-angeles-neurodoctrine-manchester-w0-3339687) |
+| **DEX** | Machine Learning Researcher | London, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-researcher-dex-london-w1-3399528) |
+| **Faculty** | Machine Learning Engineer | London, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-faculty-london-w1-3400953) |
+| **Kubrick Group** | Databricks Engineer - Manager | London, UK | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/databricks-engineer-manager-kubrick-group-london-w6-3122241) |
+| **Capgemini** | DevOps AI Platform Architecture - London, UK | London, UK | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/devops-ai-platform-architecture-london-uk-capgemini-london-w7-3361006) |
+| **Qureight** | Senior Software Engineer - Machine Learning Platform | Cambridge, London, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-software-engineer-machine-learning-platform-qureight-cambridge-w9-3059820) |
+| **Axioma Search** | Founding ML Engineer | London, UK | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/member-of-technical-staff-environments-evals-axioma-search-london-w10-249565) |
+| **Tribeca Developers** | AI Engineer | Mumbai | ₹10 L–₹15 L a year | Dec 22 | [Apply →](https://tivrin.com/jobs/ai-engineer-tribeca-developers-mumbai-2922414) |
+| **HireSort** | AI Engineer | India | ₹25 L–₹30 L a year | Dec 21 | [Apply →](https://tivrin.com/jobs/ai-engineer-hiresort-india-3555638) |
 | **Mimica** | Senior/Lead AI Engineer - Remote (LATAM) | Remote, Worldwide | Remote | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-lead-ai-engineer-remote-latam-mimica-buenos-aires-2425464) |
 | **Mimica** | Senior/Lead AI Engineer - Remote (Europe) | Remote, Worldwide | Remote | Dec 24 | [Apply →](https://tivrin.com/jobs/senior-lead-ai-engineer-remote-europe-mimica-remote-2425461) |
-| **Valtech** | Data Engineer | Remote, Worldwide | Remote | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-valtech-remote-2315121) |
-| **Halliburton** | Geoscience Internship (AI, Machine Learning ) | Abingdon, UK | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/geoscience-internship-ai-machine-learning-halliburton-abingdon-w5-1646672) |
-| **Alpaca** | Staff Data Engineer | Remote, Worldwide | Remote | Dec 23 | [Apply →](https://tivrin.com/jobs/staff-data-engineer-alpaca-remote-2245640) |
-| **Nortal** | (PR0083) Product Quality Engineer ( AI First ) | Remote, Worldwide | Remote | Dec 22 | [Apply →](https://tivrin.com/jobs/pr0083-product-quality-engineer-ai-first-nortal-remote-2453690) |
-| **Solvative** | AI/ML Engineer | Remote | Remote | Dec 25 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-solvative-ahmedabad-2479679) |
-| **Mimica** | Senior/Lead Machine Learning Engineer - Remote (Europe) | Remote, Worldwide | Remote | Dec 22 | [Apply →](https://tivrin.com/jobs/senior-lead-machine-learning-engineer-remote-europe-mimica-remote-2425460) |
-| **Lumimeds** | AI UGC Video Ads Creator - LATAM | Remote, Worldwide | Remote | Dec 22 | [Apply →](https://tivrin.com/jobs/ai-ugc-video-ads-creator-latam-lumimeds-remote-2281463) |
-| **Vodafone (VOIS)** | Lead Machine Learning Engineer \| Generative AI & Agentic AI - VOIS | Pune | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-machine-learning-engineer-generative-ai-and-agentic-ai-vois-vodafone-vois-pune-2816270) |
-| **ProcIndex (YC S25)** | AI engineer | India | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-engineer-procindex-yc-s25-india-3400340) |
-| **Zimmer Biomet** | Senior Agentic AI Engineer - Enterprise Systems Integration (SAP & Core… | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-agentic-ai-engineer-enterprise-systems-integration-sap-and-core-systems-zimmer-biomet-bengaluru-2818232) |
-| **Citi** | Senior Data AI Lead Engineer - Vice President | Pune | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-ai-lead-engineer-vice-president-match-me-resume-match-citi-pune-2817807) |
-| **Amazon** | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-amazon-hyderabad-2816951) |
-| **walplast products** | AI & Data Analytics Engineer | Navi Mumbai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-and-data-analytics-engineer-walplast-products-navi-mumbai-3289828) |
-| **EXL** | AI Data Engineer | Noida | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-data-engineer-exl-noida-3399530) |
 
 <p align="right"><a href="#ai-ml-llm--data-engineering-jobs-2026">↑ Back to top</a></p>
 
@@ -146,57 +146,52 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **True Talent Solutions Partners** | Applied AI Engineer | New York, USA | Visa · $170k–$250k/yr | Dec 26 | [Apply →](https://tivrin.com/jobs/applied-ai-engineer-true-talent-solutions-partners-new-york-w2-3170226) |
-| **Clera** | Founding Applied AI Engineer | San Francisco, USA | Visa · $180k–$230k/yr | Dec 26 | [Apply →](https://tivrin.com/jobs/founding-applied-ai-engineer-clera-san-francisco-w2-3156004) |
-| **Uprep Technology** | Senior Machine Learning Engineer | Remote | Remote · ₹12 L–₹18 L a year | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-machine-learning-engineer-uprep-technology-india-2802863) |
-| **ThinkNovaa** | Machine Learning Intern | Remote | Remote · Up to ₹10k a month | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-intern-thinknovaa-india-3399516) |
-| **phData** | Sr. Data Engineer | Remote | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-phdata-india-3338336) |
-| **www.capitalonecareers.com** | Machine Learning Engineer 5 - Finance Tech | New York, USA | Hybrid | Dec 26 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-5-finance-tech-www-capitalonecareers-com-new-york-w2-3155977) |
-| **www.capitalonecareers.com** | Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX) | New York, USA | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-4-intelligent-foundations-and-experiences-ifx-www-capitalonecareers-co-w2-3156001) |
-| **www.capitalonecareers.com** | Senior Manager, Data Scientist | McLean, New York, USA | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-manager-data-scientist-www-capitalonecareers-com-mclean-w2-3155934) |
-| **Stage-x** | Machine Learning Engineer - Fresher | Coimbatore | ₹3 L–₹5 L a year | Dec 20 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-fresher-stage-x-coimbatore-2925669) |
-| **nuplay ai** | Machine Learning Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-nuplay-ai-bengaluru-3289824) |
-| **Xander Continental** | Machine Learning Engineer | India | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-xander-continental-india-3400967) |
-| **recrew ai** | Senior Machine Learning Engineer | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-machine-learning-engineer-recrew-ai-gurugram-3289842) |
-| **PayPal** | Staff Machine Learning Engineer | Chennai, Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/staff-machine-learning-engineer-paypal-chennai-2822986) |
+| **True Talent Solutions Partners** | Product Lead, Agentic Personalization | Remote, USA | Remote · Visa · $240k–$320k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/product-lead-agentic-personalization-true-talent-solutions-partners-remote-2978133) |
+| **Clera** | Data Scientist | Remote, USA | Remote · $120k–$180k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/data-scientist-clera-new-york-2838847) |
+| **Armada** | Director, Product Management, AI Factory | Remote, USA | Remote · $164k–$205k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/director-product-management-ai-factory-armada-remote-2977998) |
+| **Uprep Technology** | Senior Data Engineer | Remote | Remote · ₹12 L–₹18 L a year | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-uprep-technology-india-2819115) |
+| **Uprep Technology** | Mid-Level Data Engineer | Remote | Remote · ₹7.2 L–₹10.8 L a year | Dec 28 | [Apply →](https://tivrin.com/jobs/mid-level-data-engineer-uprep-technology-india-2819109) |
+| **Uprep Technology** | Junior Data Engineer | Remote | Remote · ₹3.6 L–₹6 L a year | Dec 28 | [Apply →](https://tivrin.com/jobs/junior-data-engineer-uprep-technology-india-2819107) |
+| **True Talent Solutions Partners** | Senior Data & Machine Learning Engineer | New York, USA | $200k–$300k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-and-machine-learning-engineer-true-talent-solutions-partners-new-york-2838616) |
+| **Artemis** | Staff AI Researcher | New York City, USA | $250k–$280k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/staff-ai-researcher-artemis-new-york-city-2841677) |
+| **mailermen** | AI / Machine Learning Engineer | Remote | Remote · ₹24k a month | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-machine-learning-engineer-mailermen-pune-3289844) |
+| **Google** | Technical Program Manager, Physical AI and Creative Technologies, DeepMind | Multi-location | $192k–$278k/yr | Dec 28 | [Apply →](https://tivrin.com/jobs/technical-program-manager-physical-ai-and-creative-technologies-deepmind-google-cambridge-w0-3377448) |
+| **Openart** | Product Data Scientist (Growth) | Remote, USA | Remote · Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/product-data-scientist-growth-openart-remote-2824530) |
+| **StradIT** | AI Architect | Pune | ₹40 L–₹45 L a year | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-architect-stradit-pune-2824676) |
+| **Aboutpk** | Senior Data Scientist at Veriforce, USA (Remote) | Remote, USA | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-scientist-at-veriforce-usa-remote-aboutpk-remote-w4-3166502) |
+| **Federal Express Corporation** | Marketing Data Science Fellow | Remote, USA | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/marketing-data-science-fellow-federal-express-corporation-memphis-w5-2188287) |
+| **JPMorgan Chase** | Personalization Product Manager - Machine Learning Platform - Vice President | New York, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/personalization-product-manager-machine-learning-platform-vice-president-jpmorgan-chase-new-york-2836633) |
+| **Clera** | AI Engineer, Core Product | San Francisco, USA | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-engineer-core-product-clera-san-francisco-2838846) |
+| **JPMorgan Chase** | AI/ML Engineer - Senior Associate | Jersey City, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-senior-associate-jpmorgan-chase-jersey-city-2836628) |
+| **Mayo Career Site UAE** | Senior AI/ML Engineer (Hybrid) | Rochester, USA | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-ai-ml-engineer-hybrid-mayo-career-site-uae-rochester-2833075) |
+| **AI, ML & GenAI Careers - Infocampus** | Machine Learning Engineer Jobs for 0 to 10 years experience | India | ₹4 L–₹8 L a year | Dec 21 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-jobs-for-0-to-10-years-experience-ai-ml-and-genai-careers-infocampus-india-3559945) |
+| **JPMorganChase** | Applied AI/ML, Python, Cloud- Software Engineer II | Jersey City, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/applied-ai-ml-python-cloud-software-engineer-ii-jpmorganchase-jersey-city-w5-2131142) |
+| **Converge Bio** | Senior ML Researcher | Delaware, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-ml-researcher-converge-bio-delaware-w2-3562314) |
+| **PayPal** | Staff Machine Learning Engineer | Chennai, Bengaluru | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/staff-machine-learning-engineer-paypal-chennai-2822986) |
+| **Aerobotics7** | Senior Machine Learning Engineer | Remote | Remote · ₹18 L–₹30 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/senior-machine-learning-engineer-aerobotics7-india-2055607) |
+| **EXL** | Data Engineer | Gurugram | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/data-engineer-exl-gurugram-2980134) |
+| **Source.One** | AI/ML Engineer | Pune | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-source-one-pune-2980078) |
+| **Source.One** | Lead AI/ML Engineer | Pune | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/lead-ai-ml-engineer-source-one-pune-2980077) |
+| **Genpact** | Sr. Data Engineer 4B | Bengaluru | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-4b-genpact-bengaluru-2979654) |
+| **Genpact** | Lead Data Engineer 4C | Bengaluru | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/lead-data-engineer-4c-genpact-bengaluru-2979653) |
+| **IBM** | Data Engineer-Data Platforms-SnowFlake | Bengaluru | Hybrid | Dec 29 | [Apply →](https://tivrin.com/jobs/data-engineer-data-platforms-snowflake-ibm-bengaluru-2979354) |
+| **The Walt Disney Company** | Data Engineer II | Bengaluru | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/data-engineer-ii-the-walt-disney-company-bengaluru-2978035) |
+| **American Express** | Analyst-Data Science (Gen AI) | Gurugram | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/analyst-data-science-gen-ai-american-express-gurugram-2974143) |
+| **Kotak Mahindra Bank** | Data Science I_SUPPORT SERVICES_0759__1073793 | Bengaluru | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/data-science-i-support-services-0759-1073793-kotak-mahindra-bank-karnataka-2972671) |
+| **Dassault Systemes** | Senior Data Engineer | Pune | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-dassault-systemes-pune-2972651) |
+| **Coolgen Solution** | AI Solutions Lead – Delivery & Growth (Founding Team) | Coimbatore | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/ai-solutions-lead-delivery-and-growth-founding-team-coolgen-solution-coimbatore-3677067) |
+| **Citi** | Agentic AI Engineer - AVP | Pune, Chennai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/agentic-ai-engineer-avp-match-me-resume-match-citi-pune-2837696) |
+| **Google** | Senior Staff Software Engineer, AI/ML Infrastructure Engineering and… | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-staff-software-engineer-ai-ml-infrastructure-engineering-and-performance-engineering-google-bengaluru-2835431) |
+| **Genpact** | Data Engineer 4A | Pune | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/data-engineer-4a-genpact-pune-2979643) |
+| **UnitedHealth Group (Optum)** | Senior Director AI or ML Engineering | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-director-ai-or-ml-engineering-unitedhealth-group-optum-gurugram-2823646) |
 | **TE Connectivity** | STAFF SCIENTIST AI | Karnataka | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/staff-scientist-ai-te-connectivity-karnataka-2822703) |
 | **Honeywell** | Sr Advanced Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-advanced-data-engineer-honeywell-bengaluru-2822618) |
 | **Salesforce** | Director, Technical Consulting (Data & AI) | Bengaluru, Hyderabad, Pune +1 more | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/director-technical-consulting-data-and-ai-salesforce-bengaluru-2819020) |
-| **JPMorgan Chase** | Associate - Data Scientist | Mumbai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-data-scientist-jpmorgan-chase-mumbai-2817821) |
-| **American Express** | Sr Analyst-Risk Management (Data Science & Advanced Analytics) | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-analyst-risk-management-data-science-and-advanced-analytics-american-express-gurugram-2817564) |
-| **PRUDENT GLOBALTECH SOLUTIONS - PIDC Hyd** | Snowflake Consultant | Hyderabad | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/snowflake-consultant-prudent-globaltech-solutions-pidc-hyd-hyderabad-2817470) |
-| **Zensar Technologies** | Ai Architect | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-architect-zensar-technologies-bengaluru-2817447) |
-| **Hdb Financial Services** | Branch In-Charge - ML | Khagaria | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/branch-in-charge-ml-hdb-financial-services-khagaria-2817167) |
-| **Hdb Financial Services** | Operations Executive - ML | Pashchim Champaran | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/operations-executive-ml-hdb-financial-services-pashchim-champaran-2817164) |
-| **NatWest Group** | Data Engineer | Chennai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-natwest-group-chennai-3289833) |
-| **ADA** | Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-ada-bengaluru-3289835) |
-| **Talent 500 by ANSR** | Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-talent-500-by-ansr-bengaluru-3289836) |
-| **Oracle** | Data Engineer 2 | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-2-oracle-bengaluru-3289837) |
-| **Brillio** | Associate Data Engineer - R01575048 | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-data-engineer-r01575048-brillio-bengaluru-3289838) |
-| **Antal International Networks** | Agentic AI Developer | Mumbai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/agentic-ai-developer-antal-international-networks-mumbai-3289841) |
-| **Hudson Data** | Data Scientist | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-scientist-hudson-data-gurugram-3289843) |
-| **amazon science** | Data Scientist II | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-scientist-ii-amazon-science-bengaluru-3289845) |
-| **Bd** | Senior Data Engineer | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-bd-gurugram-3292805) |
-| **Bd** | Data Engineer | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-bd-gurugram-3292806) |
-| **PayPal** | Sr Data Engineer | Bengaluru | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-paypal-bengaluru-3316681) |
-| **Eneba** | Data Engineer | Remote, Worldwide | Remote · €55k–€72k/yr | Dec 8 | [Apply →](https://tivrin.com/jobs/data-engineer-eneba-remote-1326683) |
-| **Vodafone (VOIS)** | Machine Learning Engineer - Generative AI & Agentic AI | Pune | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-generative-ai-and-agentic-ai-vodafone-vois-pune-2177922) |
-| **Haleon India Consumer Health** | Machine Learning Engineer | Bengaluru | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-haleon-india-consumer-health-bengaluru-2812848) |
-| **PayPal** | Sr Machine Learning Engineer | Bengaluru | Hybrid | Dec 21 | [Apply →](https://tivrin.com/jobs/sr-machine-learning-engineer-paypal-bengaluru-2361700) |
-| **Gr8_tech** | Lead/Senior Quantitative Analyst/ Sports Betting Mathematician | Remote, Worldwide | Remote | Dec 16 | [Apply →](https://tivrin.com/jobs/lead-senior-quantitative-analyst-sports-betting-mathematician-gr8-tech-remote-2418007) |
-| **New Era Technology** | Senior Data Science & AI Lead | Remote, Worldwide | Remote | Dec 15 | [Apply →](https://tivrin.com/jobs/senior-data-science-and-ai-lead-new-era-technology-remote-2359616) |
-| **Corporeal Health Solutions** | Machine learning engineer – CHS | India | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-chs-corporeal-health-solutions-india-3425211) |
-| **Ubifly Technologies** | Machine Learning Engineer - Engineering Models | Chennai | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-engineering-models-ubifly-technologies-chennai-2395104) |
-| **opportunities.vodafone.com** | Machine Learning Engineer - Generative AI & Agentic AI | Pune | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-generative-ai-and-agentic-ai-opportunities-vodafone-com-pune-2486830) |
-| **Quicklizard/C9.004** | Data Scientist | Remote, Worldwide | Remote | Dec 15 | [Apply →](https://tivrin.com/jobs/data-scientist-quicklizard-c9-004-remote-1792128) |
-| **Constructor** | Senior Machine Learning Engineer: ML Recall / Search Quality | Remote, Worldwide | Remote · $90k/yr | Dec 5 | [Apply →](https://tivrin.com/jobs/senior-machine-learning-engineer-ml-recall-search-quality-constructor-remote-1295276) |
-| **Klypto** | Machine Learning Engineer | Chandigarh | Direct portal | Dec 19 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-klypto-in-chandigarh-2712196) |
-| **Amazon** | Machine Learning Engineer II, Amazon Freight | Gurugram | Direct portal | Dec 18 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-ii-amazon-freight-amazon-gurugram-2227706) |
-| **Afternow** | Senior Backend (AI / Machine Learning) Engineer | Remote, Worldwide | Remote · €3,000–€4,000/mo | Dec 4 | [Apply →](https://tivrin.com/jobs/senior-backend-ai-machine-learning-engineer-afternow-remote-1406052) |
-| **Experity India** | Machine Learning Engineer | Bengaluru | Direct portal | Dec 17 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-experity-india-bengaluru-2567158) |
-| **Addi** | Data Scientist \| Marketplace | Remote, Worldwide | Remote | Dec 12 | [Apply →](https://tivrin.com/jobs/data-scientist-marketplace-addi-remote-1793308) |
-| **JustMarkets** | Head of Data & AI | Remote, Worldwide | Remote | Dec 11 | [Apply →](https://tivrin.com/jobs/head-of-data-and-ai-justmarkets-remote-1736969) |
-| **Aqilea** | Machine Learning Engineer | Bengaluru | Direct portal | Dec 16 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-aqilea-bengaluru-2369017) |
+| **Quest Global** | Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-quest-global-bengaluru-2825418) |
+| **Stage-x** | Machine Learning Engineer - Fresher | Coimbatore | ₹3 L–₹5 L a year | Dec 20 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-fresher-stage-x-coimbatore-2925669) |
+| **nuplay ai** | Machine Learning Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-nuplay-ai-bengaluru-3289824) |
+| **Xander Continental** | Machine Learning Engineer | India | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-xander-continental-india-3400967) |
+| **Vodafone (VOIS)** | Lead Machine Learning Engineer \| Generative AI & Agentic AI - VOIS | Pune | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/lead-machine-learning-engineer-generative-ai-and-agentic-ai-vois-vodafone-vois-pune-2816270) |
 
 <p align="right"><a href="#ai-ml-llm--data-engineering-jobs-2026">↑ Back to top</a></p>
 
@@ -208,36 +203,40 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Weekday AI** | Chemical Engineer, AI Expert | Remote, USA | Remote · $105/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/chemical-engineer-ai-expert-weekday-ai-remote-2818688) |
-| **New Era Technology** | Data and Analytics Analyst | Remote, Worldwide | Remote · $65k–$80k/yr | Dec 24 | [Apply →](https://tivrin.com/jobs/data-and-analytics-analyst-new-era-technology-remote-2496358) |
-| **Dell Technologies** | Principal Onsite Service Engineer - AI Data Center - Memphis, Tennessee | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/principal-onsite-service-engineer-ai-data-center-memphis-tennessee-dell-technologies-united-states-2800451) |
-| **Dell Technologies** | Onsite Service Engineer - AI Data Center - Amarillo, Texas | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/onsite-service-engineer-ai-data-center-amarillo-texas-dell-technologies-united-states-2800450) |
-| **Dell Technologies** | Senior Onsite Service Engineer - AI Data Center - Oklahoma City, Oklahoma | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-onsite-service-engineer-ai-data-center-oklahoma-city-oklahoma-dell-technologies-united-states-2800449) |
+| **Omadahealth** | Senior Data Analyst, Clinical Outcomes & Value | Remote, USA | Remote · $142.6k–$178.3k/yr | Dec 29 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-clinical-outcomes-and-value-omadahealth-remote-2973242) |
+| **HealthPartners** | Senior Data Analyst – Quality Measurement | Remote, USA | Remote · $45.84–$68.76/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-quality-measurement-healthpartners-bloomington-2833225) |
+| **HealthPartners** | Principal Data Analyst | Remote, USA | Remote · $51.58–$77.37/hr | Dec 28 | [Apply →](https://tivrin.com/jobs/principal-data-analyst-healthpartners-bloomington-2833223) |
+| **Applydubai** | Data Engineer – Insurance | Abu Dhabi, Dubai, UAE | Visa · AED 18,000–28,000/mo · Tax-free | Dec 26 | [Apply →](https://tivrin.com/jobs/data-engineer-insurance-applydubaijob-com-abu-dhabi-w4-2962729) |
+| **Kamayi** | Senior Technical Engineer (Data Science & ML) | Dubai, UAE | Visa · AED 14,000–17,000/mo · Tax-free | Dec 21 | [Apply →](https://tivrin.com/jobs/senior-technical-engineer-data-science-and-ml-kamayi-dubai-w3-3929567) |
 | **G42** | Data Engineer | Abu Dhabi, UAE | Visa | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-g42-abu-dhabi-2817390) |
 | **InnovatScale** | Data Engineer | Abu Dhabi, UAE | Visa · AED 18,000–30,000/mo · Tax-free | Dec 18 | [Apply →](https://tivrin.com/jobs/data-engineer-innovatscale-abu-dhabi-w8-2930851) |
 | **Raw Ventures** | Data & BI Engineer — Commodity Markets Analytics (CTRM Platform) | Remote, UAE | Remote · Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/data-and-bi-engineer-commodity-markets-analytics-ctrm-platform-raw-ventures-remote-w2-2547238) |
-| **eSimplicity** | Lead Data Engineer | Remote, USA | Remote | Dec 27 | [Apply →](https://tivrin.com/jobs/lead-data-engineer-esimplicity-remote-w2-3174762) |
+| **Dyson** | Lead Data Intelligence Machine Learning Engineer | Dubai, UAE | Hybrid · Visa | Dec 27 | [Apply →](https://tivrin.com/jobs/lead-data-intelligence-machine-learning-engineer-dyson-dubai-w8-3898898) |
 | **Ruby Labs** | Senior Data Analyst | Remote, Worldwide | Remote | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-ruby-labs-remote-2512245) |
+| **Parkview Health** | Research Data Engineer | Fort Wayne, USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/research-data-engineer-parkview-health-fort-wayne-2834095) |
+| **Navy Federal Credit Union** | Principal Data Engineer | USA | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/principal-data-engineer-navy-federal-credit-union-united-states-2831304) |
 | **Caliberly** | AI Data Engineer | Dubai, UAE | Visa · AED 25,000–30,000/mo · Tax-free | Dec 16 | [Apply →](https://tivrin.com/jobs/ai-data-engineer-caliberly-dubai-2362080) |
-| **jobs.chsinc.com** | Data Engineer, Associate | Inver Grove Heights, USA | Hybrid | Dec 26 | [Apply →](https://tivrin.com/jobs/data-engineer-associate-jobs-chsinc-com-inver-grove-heights-w2-3122198) |
-| **Dominos** | Senior Data Engineer | Ann Arbor, USA | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-dominos-ann-arbor-w4-2654363) |
-| **Trigyn** | Senior Data Engineer | Albany, New York, USA | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-trigyn-albany-w8-3670590) |
-| **Iawmqy** | Principal Onsite Service Engineer - AI Data Center - Memphis, Tennessee | USA | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/principal-onsite-service-engineer-ai-data-center-memphis-tennessee-iawmqy-united-states-2803450) |
-| **Iawmqy** | Onsite Service Engineer - AI Data Center - Amarillo, Texas | USA | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/onsite-service-engineer-ai-data-center-amarillo-texas-iawmqy-united-states-2803449) |
-| **Iawmqy** | Senior Onsite Service Engineer - AI Data Center - Oklahoma City, Oklahoma | USA | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-onsite-service-engineer-ai-data-center-oklahoma-city-oklahoma-iawmqy-united-states-2803448) |
-| **Rak Bank** | Associate Vice President - Fraud Risk Data Analytics | UAE | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/associate-vice-president-fraud-risk-data-analytics-rak-bank-united-arab-emirates-2475177) |
+| **CHI Software** | Data Engineer/Architect (Databricks) | Remote, UAE | Remote · Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/data-engineer-architect-databricks-chi-software-remote-w4-3181609) |
+| **Al-Futtaim** | Emiratization \| Data Analyst \| Al-Futtaim Automotive \| Abu Dhabi | Abu Dhabi, UAE | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/emiratization-data-analyst-al-futtaim-automotive-abu-dhabi-al-futtaim-abu-dhabi-w8-3906659) |
+| **Emirates Group** | Principal Data Engineer (Emirates) job in Dubai at Emirates Group - Sha5r | Dubai, UAE | Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/principal-data-engineer-emirates-job-in-dubai-at-emirates-group-sha5r-emirates-group-dubai-w6-2814828) |
+| **NatWest Group** | Data Engineer | Chennai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-natwest-group-chennai-3289833) |
+| **ADA** | Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-ada-bengaluru-3289835) |
+| **Talent 500 by ANSR** | Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-talent-500-by-ansr-bengaluru-3289836) |
+| **Oracle** | Data Engineer 2 | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-2-oracle-bengaluru-3289837) |
+| **Bd** | Data Engineer | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-engineer-bd-gurugram-3292806) |
+| **GoAhead Consulting** | Data Engineer | Dubai, UAE | Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/data-engineer-goahead-consulting-dubai-w4-2728858) |
+| **Vodafone (VOIS)** | AI Cloud Platform Engineer \| GCP, Terraform & DevOps - VOIS | Pune | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-cloud-platform-engineer-gcp-terraform-and-devops-vois-vodafone-vois-pune-2816269) |
 | **Atos / Eviden** | SAP Business Data Cloud and AI - Program Manager | Navi Mumbai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/sap-business-data-cloud-and-ai-program-manager-atos-eviden-navi-mumbai-2817004) |
 | **Accenture** | Data Engineer (Advanced Data Visualization Techniques, 2-4 yrs) | Bengaluru | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/data-engineer-advanced-data-visualization-techniques-2-4-yrs-accenture-bengaluru-2998198) |
+| **Teradyne India** | MLops Engineer - Simulation (Universal Robots, Bangalore - India) | Bengaluru | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/mlops-engineer-simulation-universal-robots-bangalore-india-teradyne-india-bengaluru-3386864) |
 | **Midis Group** | Cloudera Data Engineer | Dubai, UAE | Visa | Dec 20 | [Apply →](https://tivrin.com/jobs/cloudera-data-engineer-midis-group-dubai-w0-3080499) |
-| **PWC** | Consulting D&C Engineering, Cloud & Data (AI Solution Architect) Senior… | Dubai, UAE | Hybrid · Visa | Dec 20 | [Apply →](https://tivrin.com/jobs/consulting-dandc-engineering-cloud-and-data-ai-solution-architect-senior-manager-dubai-pwc-dubai-w3-3428598) |
 | **Accenture** | AI Native Software Engineer (DevOps Architecture, 8-12 yrs) | Bengaluru | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/ai-native-software-engineer-devops-architecture-8-12-yrs-accenture-bengaluru-3003330) |
 | **Mapon** | Senior Data Engineer \| remote (EU) | Remote, Worldwide | Remote · From €4,500/mo | Dec 10 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-remote-eu-mapon-remote-1603513) |
+| **Gatewayconsultants** | Cloud Solutions Architect (AI/Cloud Transformation) | Remote | Remote | Dec 21 | [Apply →](https://tivrin.com/jobs/cloud-solutions-architect-ai-cloud-transformation-gatewayconsultants-hyderabad-3505448) |
 | **Bajaj Finance** | Data Engineer | Pune | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/data-engineer-bajaj-finance-pune-2485767) |
 | **Vegapay Technology** | Data Engineer | Bengaluru | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/data-engineer-vegapay-technology-bengaluru-2479444) |
-| **IBM** | Data Engineer-Data Platforms-Google | Bengaluru | Hybrid | Dec 24 | [Apply →](https://tivrin.com/jobs/data-engineer-data-platforms-google-ibm-bengaluru-2502896) |
+| **Accenture** | Data Engineer | Kolkata | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/data-engineer-accenture-kolkata-3069928) |
 | **Trust Wallet** | Senior Data Engineer | Remote, Worldwide | Worldwide | Dec 16 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-trust-wallet-remote-1890941) |
-| **Sun King** | Data Engineer | Remote | Remote | Dec 21 | [Apply →](https://tivrin.com/jobs/data-engineer-sun-king-delhi-2820737) |
-| **Quest Global** | Data Engineer | Chennai | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-engineer-quest-global-chennai-2436987) |
 | **State Street** | Data Engineer - Oficer | Bengaluru | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-engineer-oficer-state-street-bengaluru-2428428) |
 | **Angel One** | Data Engineer 2 | Bengaluru | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-engineer-2-angel-one-bengaluru-2483547) |
 | **Ascendion** | Data Engineer, Databricks | Bengaluru | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-engineer-databricks-ascendion-bengaluru-2483315) |
@@ -246,23 +245,19 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **Chadwick Professional Services** | Data Engineer - HBase | Delhi | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-engineer-hbase-chadwick-professional-services-delhi-2979724) |
 | **NTT Data** | Data Engineer - Offshore | India | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-offshore-ntt-data-india-2499543) |
 | **Labcorp** | Data Engineer - Consumer | Bengaluru, Mumbai | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-consumer-labcorp-bengaluru-2347681) |
-| **The Walt Disney Company** | Data Engineer II | Bengaluru | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-ii-the-walt-disney-company-bengaluru-2333164) |
 | **Lloyds Offshore Global Services** | Data Engineer | Hyderabad | Hybrid | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-lloyds-offshore-global-services-hyderabad-2911640) |
-| **Fujitsu** | Data Engineer-Cloud/SaaS Technical(Snowflake/Data) | Bengaluru, India | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-cloud-saas-technical-snowflake-data-fujitsu-bengaluru-2324761) |
+| **Fujitsu** | Data Engineer-Cloud/SaaS Technical(Snowflake/Data) | Bengaluru, India | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-cloud-saas-technical-snowflake-data-fujitsu-bengaluru-2324760) |
 | **Saarthee** | MLOps Engineer | Bengaluru | ₹18 L–₹25 L a year | Dec 15 | [Apply →](https://tivrin.com/jobs/mlops-engineer-saarthee-bengaluru-2286406) |
+| **Eneba** | Data Engineer | Remote, Worldwide | Remote · €55k–€72k/yr | Dec 8 | [Apply →](https://tivrin.com/jobs/data-engineer-eneba-remote-1326683) |
+| **CodeContent** | MLOps & LLM Evaluation Engineer-Writer | Remote | Remote | Dec 20 | [Apply →](https://tivrin.com/jobs/mlops-and-llm-evaluation-engineer-writer-codecontent-india-3424101) |
 | **FlexTrade** | Data Engineer | Pune | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-flextrade-pune-2417676) |
 | **Amazon** | Data Engineer -I | Chennai | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-i-amazon-chennai-2482626) |
 | **Amazon** | Data Engineer, Amazon Business Flywheel Inputs | Hyderabad | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-amazon-business-flywheel-inputs-amazon-hyderabad-2482602) |
-| **Genpact** | Data Engineer 4A | Hyderabad | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-4a-genpact-hyderabad-2375662) |
 | **Adobe** | Data Engineer 3 - PySpark, Databricks (Data & AI Governance) | Noida | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-3-pyspark-databricks-data-and-ai-governance-adobe-noida-2161130) |
 | **Team Computers** | Data Engineer | Mumbai | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-team-computers-mumbai-3148949) |
 | **OTP banka d.d.** | Data Engineer / FinOps Specialist (Specialist upravljanja proračuna in… | Doma | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-finops-specialist-specialist-upravljanja-prora-una-in-dobaviteljev-za-digitalno-podro-je-m-otp-banka-d-d-doma-3339777) |
 | **OTP banka d.d.** | Data Engineer / Data Architecture Specialist (Arhitekt digitalnih… | Doma | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-data-architecture-specialist-arhitekt-digitalnih-podatkov-m-otp-banka-d-d-doma-3339778) |
 | **OTP banka d.d.** | Data Engineer / Data & AI Platform Specialist (Sistemski inženir… | Doma | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-engineer-data-and-ai-platform-specialist-sistemski-in-enir-specialist-m-otp-banka-d-d-doma-3339779) |
-| **Dun & Bradstreet** | Data Engineer I (R-20408) | Hyderabad | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-i-r-20408-dun-and-bradstreet-hyderabad-2218122) |
-| **Cummins** | Data Engineer - Senior | Pune | Hybrid | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-senior-cummins-pune-2329644) |
-| **Genzeon** | Data Engineer | Hyderabad | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-genzeon-hyderabad-2315181) |
-| **Teleperformance (TP)** | Data Engineer I | Gurugram | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-i-teleperformance-tp-gurugram-2443873) |
 
 <p align="right"><a href="#ai-ml-llm--data-engineering-jobs-2026">↑ Back to top</a></p>
 
@@ -274,27 +269,48 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Siddhant Chawla** | International Trade Associate (AI Tools)- Freelance - Fresher (WFH & Part… | Remote | Remote · ₹280–₹460 a hour | Dec 26 | [Apply →](https://tivrin.com/jobs/international-trade-associate-ai-tools-freelance-fresher-wfh-and-part-time-siddhant-chawla-delhi-2902162) |
+| **recruitbots ai** | Associate AI Engineer | Remote | Remote · ₹4 L–₹8 L a year | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-ai-engineer-recruitbots-ai-india-3398325) |
+| **ThinkNovaa** | Machine Learning Intern | Remote | Remote · Up to ₹10k a month | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-intern-thinknovaa-india-3399516) |
+| **Uprep Technology** | Senior AI / Prompt Engineer | Remote | Remote · ₹12 L–₹18 L a year | Dec 27 | [Apply →](https://tivrin.com/jobs/senior-ai-prompt-engineer-uprep-technology-india-2802931) |
 | **Sarvsuraksha IT** | Data and Computer Vision Engineer | Delhi | ₹2 L–₹6 L a year | Dec 26 | [Apply →](https://tivrin.com/jobs/data-and-computer-vision-engineer-sarvsuraksha-it-delhi-2802517) |
-| **Priberry** | Data Science Intern | Delhi | ₹40k–₹60k a month | Dec 27 | [Apply →](https://tivrin.com/jobs/data-science-intern-priberry-delhi-3072588) |
+| **Sarvsuraksha IT** | AI / ML Engineer | Delhi | ₹2 L–₹6 L a year | Dec 26 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-sarvsuraksha-it-delhi-2802515) |
 | **Shopnavi** | Data Scientist (WFH) | Remote | Remote · ₹4.5 L–₹7 L a year | Dec 23 | [Apply →](https://tivrin.com/jobs/data-scientist-wfh-shopnavi-bengaluru-2729414) |
+| **phData** | Sr. Data Engineer | Remote | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-phdata-india-3338336) |
+| **Wadhwani AI** | Machine Learning Scientist (ASR) | Remote | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/machine-learning-scientist-asr-wadhwani-ai-india-2058209) |
 | **Zetheta Algorithms** | Data Science Intern | Remote | Remote | Dec 28 | [Apply →](https://tivrin.com/jobs/data-science-intern-zetheta-algorithms-india-3399535) |
 | **Vision Software Solutions** | Computer Vision Executive - Fresher (WFH) | Remote | Remote · ₹2 L–₹12 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/computer-vision-executive-fresher-wfh-vision-software-solutions-kolkata-2097731) |
+| **UnitedHealth Group (Optum)** | Senior Data Scientist | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-scientist-unitedhealth-group-optum-gurugram-2823645) |
+| **Hudson Data** | Data Scientist | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-scientist-hudson-data-gurugram-3289843) |
+| **amazon science** | Data Scientist II | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-scientist-ii-amazon-science-bengaluru-3289845) |
+| **Antal International Networks** | Agentic AI Developer | Mumbai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/agentic-ai-developer-antal-international-networks-mumbai-3289841) |
+| **American Express** | Sr Analyst-Risk Management (Data Science & Advanced Analytics) | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-analyst-risk-management-data-science-and-advanced-analytics-american-express-gurugram-2817564) |
+| **PRUDENT GLOBALTECH SOLUTIONS - PIDC Hyd** | Snowflake Consultant | Hyderabad | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/snowflake-consultant-prudent-globaltech-solutions-pidc-hyd-hyderabad-2817470) |
+| **Zensar Technologies** | Ai Architect | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-architect-zensar-technologies-bengaluru-2817447) |
+| **Hdb Financial Services** | Branch In-Charge - ML | Khagaria | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/branch-in-charge-ml-hdb-financial-services-khagaria-2817167) |
+| **Hdb Financial Services** | Operations Executive - ML | Pashchim Champaran | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/operations-executive-ml-hdb-financial-services-pashchim-champaran-2817164) |
+| **Amazon** | Software Development Engineer, 3P Seller Tools and Gen AI Solutions, ISS | Hyderabad | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/software-development-engineer-3p-seller-tools-and-gen-ai-solutions-iss-amazon-hyderabad-2816951) |
+| **Dassault Systemes** | Senior AI Data Engineer | Pune | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-ai-data-engineer-dassault-systemes-pune-2972660) |
+| **Dassault Systemes** | Senior AI Engineer | Pune | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-ai-engineer-dassault-systemes-pune-2972656) |
+| **walplast products** | AI & Data Analytics Engineer | Navi Mumbai | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-and-data-analytics-engineer-walplast-products-navi-mumbai-3289828) |
+| **Brillio** | Associate Data Engineer - R01575048 | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/associate-data-engineer-r01575048-brillio-bengaluru-3289838) |
+| **recrew ai** | Senior Machine Learning Engineer | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-machine-learning-engineer-recrew-ai-gurugram-3289842) |
+| **Bd** | Senior Data Engineer | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-bd-gurugram-3292805) |
+| **PayPal** | Sr Data Engineer | Bengaluru | Hybrid | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-data-engineer-paypal-bengaluru-3316681) |
+| **EXL** | AI Data Engineer | Noida | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-data-engineer-exl-noida-3399530) |
 | **Brillio** | Brillio Associate Data Engineer | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/brillio-associate-data-engineer-brillio-bengaluru-3409518) |
+| **Sunbeam School OF Excellence (CBSE)** | AI & ChatGPT Experts | Vellore | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/ai-and-chatgpt-experts-sunbeam-school-of-excellence-cbse-vellore-3438147) |
+| **Ubique Systems** | Senior Data Engineer | Kolkata | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/senior-data-engineer-ubique-systems-kolkata-3624047) |
 | **Myntra** | Lead Data Scientist | Bengaluru | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/lead-data-scientist-myntra-bengaluru-2657927) |
 | **Rekruton Technologies** | Data Scientist III | Ahmedabad | ₹18 L–₹36 L a year | Dec 19 | [Apply →](https://tivrin.com/jobs/data-scientist-iii-rekruton-technologies-ahmedabad-2782324) |
 | **NielsenIQ** | Data Scientist | Vadodara | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/data-scientist-nielseniq-vadodara-2797189) |
-| **JPMorganChase** | Applied Artificial Intelligence & Machine Learning- Markets Operations -… | Bengaluru | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/applied-artificial-intelligence-and-machine-learning-markets-operations-vice-president-jpmorganchase-bengaluru-2964883) |
-| **HCLTech** | AI Developer II | India | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/ai-developer-ii-hcltech-india-3185666) |
-| **HCLTech** | Snowflake Senior Data Engineer | Nagpur | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/snowflake-senior-data-engineer-hcltech-nagpur-3187050) |
-| **HCLTech** | GCP Senior Data Engineer | Nagpur | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/gcp-senior-data-engineer-hcltech-nagpur-3186801) |
 | **Adobe** | Research Scientist (Applied) - IV | Noida | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/research-scientist-applied-iv-adobe-noida-2162567) |
-| **Wipro** | Snowflake Administrator | Hyderabad | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/snowflake-administrator-wipro-hyderabad-3053551) |
-| **TalView Hyderabad India** | Data Science Intern | Bengaluru | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/data-science-intern-talview-hyderabad-india-bengaluru-3192157) |
-| **FactSet** | Director, Engineering AI Evaluation | Hyderabad | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/director-engineering-ai-evaluation-factset-hyderabad-2494742) |
+| **SoftSages Technology** | AI/ML Engineer | Vadodara | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-softsages-technology-vadodara-3388987) |
+| **Flowgrad Technology Solutions** | Computer Vision Engineer | Remote | Remote | Dec 21 | [Apply →](https://tivrin.com/jobs/computer-vision-engineer-flowgrad-technology-solutions-india-3459651) |
 | **AGCO Corporation** | Data Scientist I | Pune | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/data-scientist-i-agco-corporation-pune-2996735) |
 | **Xoriant** | Data Scientist (Demand Planning) | Bengaluru | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-scientist-demand-planning-xoriant-bengaluru-2492681) |
+| **Accenture** | AI / ML Engineer | Kolkata | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/ai-ml-engineer-accenture-kolkata-3069926) |
 | **RemoteJobsOne** | Data Scientist - Remote (India, US & Germany) | Remote | Remote | Dec 21 | [Apply →](https://tivrin.com/jobs/data-scientist-remote-india-us-and-germany-remotejobsone-mumbai-3051259) |
+| **Amazon** | Data Scientist II, AWS - Quick | Chennai | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/data-scientist-ii-aws-quick-amazon-chennai-2482623) |
 | **HCL** | HCL Analyst – Generative AI Multiple Location Hiring For Freshers | Noida, Hyderabad, Chennai +2 more | Direct portal | Dec 24 | [Apply →](https://tivrin.com/jobs/hcl-analyst-generative-ai-multiple-location-hiring-for-freshers-hcl-noida-3410278) |
 | **Nike** | Data Scientist II, ITC | Karnataka | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-scientist-ii-itc-nike-karnataka-2828283) |
 | **Reliance Jio** | Data Scientist | Hyderabad | Direct portal | Dec 23 | [Apply →](https://tivrin.com/jobs/data-scientist-reliance-jio-hyderabad-2404765) |
@@ -303,27 +319,6 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | **HSBC Global Services** | Data Scientist | Kolkata | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-scientist-hsbc-global-services-kolkata-2846289) |
 | **JPMorganChase** | Data Scientist Lead - Agentic Solutions | Bengaluru | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-scientist-lead-agentic-solutions-jpmorganchase-bengaluru-2996732) |
 | **Greenhorn Wellness** | Data Scientist | India | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-scientist-greenhorn-wellness-india-2585354) |
-| **Cummins Talent Acquisition** | Data Scientist - Senior | Pune | Direct portal | Dec 22 | [Apply →](https://tivrin.com/jobs/data-scientist-senior-cummins-talent-acquisition-pune-3050193) |
-| **JPMorgan Chase** | Data Scientist Lead - Agentic Solutions | Bengaluru | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/data-scientist-lead-agentic-solutions-jpmorgan-chase-bengaluru-2315491) |
-| **Corporeal Health Solutions** | Data scientist – CHS | India | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/data-scientist-chs-corporeal-health-solutions-india-3425212) |
-| **Wipro** | DATA SCIENTIST LEAD L1 | Chennai | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/data-scientist-lead-l1-wipro-chennai-2816492) |
-| **data science jobs uk** | Data Scientist | Delhi | Hybrid | Dec 21 | [Apply →](https://tivrin.com/jobs/data-scientist-data-science-jobs-uk-delhi-3189621) |
-| **iQud** | AI Engineer – Computer Vision | Gandhinagar | Direct portal | Dec 21 | [Apply →](https://tivrin.com/jobs/ai-engineer-computer-vision-iqud-gandhinagar-3342439) |
-| **Xenonstack** | Data Scientist | Chandigarh | Direct portal | Dec 20 | [Apply →](https://tivrin.com/jobs/data-scientist-xenonstack-chandigarh-2844367) |
-| **Cummins** | Data Scientist | Pune | Direct portal | Dec 18 | [Apply →](https://tivrin.com/jobs/data-scientist-cummins-pune-1947964) |
-| **Smart Working Solutions** | Computer Vision Engineer (Remote, Contract) {AS358] | Remote | Remote | Dec 14 | [Apply →](https://tivrin.com/jobs/computer-vision-engineer-remote-contract-as358-smart-working-solutions-delhi-2349532) |
-| **PayPal** | Data Scientist | Bengaluru, Chennai | Hybrid | Dec 18 | [Apply →](https://tivrin.com/jobs/data-scientist-paypal-bengaluru-2687396) |
-| **Cloudflare India** | Data Scientist, Web Security | Bengaluru | Direct portal | Dec 18 | [Apply →](https://tivrin.com/jobs/data-scientist-web-security-cloudflare-india-bengaluru-3192160) |
-| **KMK Consulting** | Data Scientist | India | Direct portal | Dec 17 | [Apply →](https://tivrin.com/jobs/data-scientist-kmk-consulting-india-2443761) |
-| **EY** | Senior AI Developer (GenAI, Agentic AI and Computer Vision) | Bengaluru, India | Direct portal | Dec 18 | [Apply →](https://tivrin.com/jobs/senior-ai-developer-genai-agentic-ai-and-computer-vision-ey-kochi-2491350) |
-| **Version 1** | Data Scientist | Remote | Remote | Dec 14 | [Apply →](https://tivrin.com/jobs/data-scientist-version-1-bengaluru-2996808) |
-| **Lam Research** | Data Scientist 2 | Bengaluru | Direct portal | Dec 17 | [Apply →](https://tivrin.com/jobs/data-scientist-2-lam-research-bengaluru-2178283) |
-| **McCormick** | DATA SCIENTIST | Gurugram | Direct portal | Dec 16 | [Apply →](https://tivrin.com/jobs/data-scientist-mccormick-gurugram-2332499) |
-| **PhonePe** | Data Scientist (ML) - 3 to 5 years | Bengaluru | Direct portal | Dec 16 | [Apply →](https://tivrin.com/jobs/data-scientist-ml-3-to-5-years-phonepe-bengaluru-2292538) |
-| **Coditude** | Data Scientist | Pune | Direct portal | Dec 16 | [Apply →](https://tivrin.com/jobs/data-scientist-coditude-pune-2236645) |
-| **fedex gcs** | Data Scientist-Senior I | Chennai | Direct portal | Dec 15 | [Apply →](https://tivrin.com/jobs/data-scientist-senior-i-fedex-gcs-chennai-2444081) |
-| **Birlasoft** | Data Scientist, AI engineer | Hinjawadi | Direct portal | Dec 15 | [Apply →](https://tivrin.com/jobs/data-scientist-ai-engineer-birlasoft-hinjawadi-2322299) |
-| **Wipro** | DATA SCIENTIST L3 | Hyderabad | Direct portal | Dec 15 | [Apply →](https://tivrin.com/jobs/data-scientist-l3-wipro-hyderabad-2188721) |
 
 <p align="right"><a href="#ai-ml-llm--data-engineering-jobs-2026">↑ Back to top</a></p>
 
@@ -336,24 +331,44 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 | Company | Role | Location | Pay / Mode | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **JobSPhere** | Data Analyst | Remote | Remote · Up to ₹30k a month | Dec 28 | [Apply →](https://tivrin.com/jobs/data-analyst-jobsphere-india-3400956) |
+| **Applydubai** | Loyalty Data Analyst | Dubai, UAE | Visa · SAR 18,000–25,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/loyalty-data-analyst-applydubaijob-com-riyadh-w4-2963702) |
+| **Applydubai** | Sales Data Analyst | Dubai, UAE | Visa · SAR 4,000–7,000/mo · Tax-free | Dec 23 | [Apply →](https://tivrin.com/jobs/sales-data-analyst-applydubaijob-com-riyadh-w4-2963709) |
 | **New Trainee** | Data Analyst | India | ₹3 L–₹8 L a year | Dec 26 | [Apply →](https://tivrin.com/jobs/data-analyst-new-trainee-india-2802457) |
 | **Grown Diamond Corp** | Analytics Executive - GA4, GTM, Looker Studio | Jaipur | ₹5 L–₹8 L a year | Dec 25 | [Apply →](https://tivrin.com/jobs/analytics-executive-ga4-gtm-looker-studio-grown-diamond-corp-jaipur-2821413) |
-| **Emcm** | Jun'26: Data Analytics - India Developer II, Business Intelligence | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/jun-26-data-analytics-india-developer-ii-business-intelligence-emcm-gurugram-2822602) |
-| **NeST Digital** | Flight Data Analyst | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/flight-data-analyst-nest-digital-bengaluru-2817748) |
+| **BlackStone eIT** | Analytics Lead | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/analytics-lead-blackstone-eit-abu-dhabi-w4-2603955) |
+| **BlackStone eIT** | Data Analyst | Abu Dhabi, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/data-analyst-blackstone-eit-abu-dhabi-w4-2603957) |
+| **Property Finder** | Associate, Product Analytics | Dubai, UAE | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/associate-product-analytics-property-finder-dubai-w7-3286842) |
+| **Egis Group** | Data Analyst – Riyadh job in Riyadh at Egis Group - Sha5r | Riyadh, KSA | Visa | Dec 25 | [Apply →](https://tivrin.com/jobs/data-analyst-riyadh-job-in-riyadh-at-egis-group-sha5r-egis-group-riyadh-w6-2818886) |
+| **Etihad Airways** | Flight Data Analyst | Abu Dhabi, UAE | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/flight-data-analyst-etihad-airways-abu-dhabi-w6-3077509) |
+| **H. M. Al Rugaib & Sons Trading Co** | E-commerce Data Analyst | Al Khobar, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/e-commerce-data-analyst-h-m-al-rugaib-and-sons-trading-co-al-khobar-w10-3977767) |
+| **Novo Nordisk** | Sr Manager Consumer Insights & Analytics | Riyadh, KSA | Visa | Dec 24 | [Apply →](https://tivrin.com/jobs/sr-manager-consumer-insights-and-analytics-novo-nordisk-riyadh-2483574) |
+| **Majid Al Futtaim** | Manager Data Analytics and Business Insights at Majid Al Futtaim in Dubai | Dubai, UAE | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/manager-data-analytics-and-business-insights-at-majid-al-futtaim-in-dubai-majid-al-futtaim-dubai-w6-3188867) |
+| **Majid Al Futtaim** | Manager - Data Analytics and Business Insights | Dubai, UAE | Visa | Dec 23 | [Apply →](https://tivrin.com/jobs/manager-data-analytics-and-business-insights-majid-al-futtaim-dubai-w2-2934703) |
+| **IND-Medtronic MiniMed** | Associate Advanced Analytics Analyst | Pune | Direct portal | Dec 29 | [Apply →](https://tivrin.com/jobs/associate-advanced-analytics-analyst-ind-medtronic-minimed-pune-2980237) |
+| **NeST Digital** | Flight Data Analyst | Bengaluru | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/flight-data-analyst-nest-digital-bengaluru-3387246) |
+| **Norconsult Telematics** | AI Business Analyst | Riyadh, KSA | Visa | Dec 22 | [Apply →](https://tivrin.com/jobs/ai-business-analyst-norconsult-telematics-riyadh-w9-3049952) |
 | **American Express** | Sr Analyst (Data & Analytics) | Gurugram | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/sr-analyst-data-and-analytics-american-express-gurugram-2817566) |
+| **Grow** | Data Analyst | Surat | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-analyst-grow-surat-3651397) |
 | **5109 EKC Advanced Electronics India** | Data Analyst/Developer (VBA, Power Query, Power BI, Python) | Hyderabad, Andhra Pradesh | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-analyst-developer-vba-power-query-power-bi-python-5109-ekc-advanced-electronics-india-hyderabad-3348978) |
+| **Qnity** | Data Analyst/Developer (VBA, Power Query, Power BI, Python) | Hyderabad | Direct portal | Dec 28 | [Apply →](https://tivrin.com/jobs/data-analyst-developer-vba-power-query-power-bi-python-qnity-hyderabad-3458949) |
 | **Citi** | Banking - Business Analytics Sr Analyst - Assistant Vice President | Mumbai | Direct portal | Dec 27 | [Apply →](https://tivrin.com/jobs/banking-business-analytics-sr-analyst-assistant-vice-president-match-me-resume-match-citi-mumbai-2661400) |
+| **Egis Group** | Data Analyst | Riyadh, KSA | Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/data-analyst-egis-group-riyadh-w4-2369951) |
+| **EGIS** | Data Analyst | Riyadh, KSA | Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/data-analyst-egis-riyadh-w4-2971794) |
+| **Ninja** | Data analytics Specialist | Riyadh, KSA | Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/data-analytics-specialist-ninja-riyadh-w7-3309778) |
+| **HungerStation** | Data Analyst II (Saudi National) | Riyadh, KSA | Visa | Dec 21 | [Apply →](https://tivrin.com/jobs/data-analyst-ii-saudi-national-hungerstation-riyadh-w7-3308126) |
+| **ZB Global Services** | Associate Director, Data, Analytics & AI | Bengaluru | Hybrid | Dec 27 | [Apply →](https://tivrin.com/jobs/associate-director-data-analytics-and-ai-zb-global-services-bengaluru-1133427) |
+| **Al-Watania Information Systems** | BI Developer | Riyadh, KSA | Visa | Dec 20 | [Apply →](https://tivrin.com/jobs/bi-developer-al-watania-information-systems-riyadh-w1-3157421) |
+| **Al-Watania Information Systems** | BI Developer - Incorta | Riyadh, KSA | Visa | Dec 20 | [Apply →](https://tivrin.com/jobs/bi-developer-incorta-al-watania-information-systems-riyadh-w4-2293444) |
+| **Alwatania Information Systems** | BI Developer - Incorta | Riyadh, KSA | Visa | Dec 20 | [Apply →](https://tivrin.com/jobs/bi-developer-incorta-alwatania-information-systems-riyadh-w4-2299806) |
+| **athGADLANG** | Senior Analyst – Analytics & Reporting | Riyadh, KSA | Visa | Dec 19 | [Apply →](https://tivrin.com/jobs/senior-analyst-analytics-and-reporting-athgadlang-riyadh-w7-2484811) |
 | **Wipro** | Data Analyst | Hyderabad | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/data-analyst-wipro-hyderabad-3053783) |
 | **Sutherland India** | L3-Data Analyst-CRL | Hyderabad | Direct portal | Dec 26 | [Apply →](https://tivrin.com/jobs/l3-data-analyst-crl-sutherland-india-hyderabad-3053632) |
 | **AG1** | Senior Data Analyst, International | Remote, Worldwide | Remote · €67k–€84k/yr | Dec 11 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-international-ag1-remote-1791191) |
-| **Ecolab India** | Data Analyst | Bengaluru | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/data-analyst-ecolab-india-bengaluru-2983832) |
-| **fluid touch pte** | Data Analyst | Secunderabad | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/data-analyst-fluid-touch-pte-secunderabad-3051434) |
-| **ARI** | Business Intelligence Developer | Chennai | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/business-intelligence-developer-ari-chennai-3052840) |
-| **Emapta Global** | Senior Manager, Business Intelligence | Coimbatore | Direct portal | Dec 25 | [Apply →](https://tivrin.com/jobs/senior-manager-business-intelligence-emapta-global-coimbatore-3188270) |
 | **Engflow** | Senior Data Analyst, Customer Value | Remote, Worldwide | Remote | Dec 17 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-customer-value-engflow-remote-2532918) |
+| **Jobskey Consultancy** | Data Analytics & BI Director | Riyadh, KSA | Visa | Dec 17 | [Apply →](https://tivrin.com/jobs/data-analytics-and-bi-director-jobskey-consultancy-riyadh-2454852) |
 | **Ifit** | Director, Data & Analytics | Remote, Worldwide | Remote | Dec 15 | [Apply →](https://tivrin.com/jobs/director-data-and-analytics-ifit-remote-1797189) |
 | **Ovoko** | Data Analyst | Remote, Worldwide | Worldwide · €3,000/mo | Nov 27 | [Apply →](https://tivrin.com/jobs/data-analyst-ovoko-vilnius-2421708) |
-| **Nuitée** | Senior Data Analyst | Remote, Worldwide | Remote | Dec 7 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-nuit-e-remote-1565368) |
+| **Nuitée** | Senior Data Analyst | Remote, Worldwide | Remote | Dec 7 | [Apply →](https://tivrin.com/jobs/senior-data-analyst-nuit-e-remote-2978649) |
 | **ŌURA** | AI Productivity Senior Data Analyst | Remote, Worldwide | Remote · $150k–$177k/yr | Nov 26 | [Apply →](https://tivrin.com/jobs/ai-productivity-senior-data-analyst-ura-remote-1187454) |
 | **OnHires** | Head of Data & Analytics (iGaming) | Remote, Worldwide | Remote | Nov 27 | [Apply →](https://tivrin.com/jobs/head-of-data-and-analytics-igaming-onhires-remote-1540685) |
 | **Qventus** | Senior Analytics Specialist | Remote, Worldwide | Remote | Nov 20 | [Apply →](https://tivrin.com/jobs/senior-analytics-specialist-qventus-remote-1472467) |
